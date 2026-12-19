@@ -1,0 +1,4 @@
+sku,barcode,name,category,cost_price,sell_price,stock,min_stock,unit,description,image_url,is_active
+MNM-101,8991009901,Americano Dingin,Minuman,9000,18000,50,10,cup,Espresso double shot dengan air dingin,,true
+SNK-101,8993009901,Brownies Coklat,Snack,11000,22000,20,5,pcs,Brownies panggang lembut rasa coklat pekat,,true
+MKN-101,8992009901,Roti Bakar Keju,Makanan,10000,19000,25,5,porsi,Roti bakar tebal dengan parutan keju cheddar,,true
